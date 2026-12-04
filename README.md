@@ -1,5 +1,8 @@
 # pizzer-a-La-Toscana_Jams-Ramirez
 
+NOMBRE Y MATRICULA: Jams Ismael Ramirez 2024-3966.
+
+
 Pizzería La Toscana es una aplicación de escritorio desarrollada en C# utilizando Windows Forms en Visual Studio. Su objetivo es facilitar el registro y cálculo de pedidos de pizzas, permitiendo introducir los datos del cliente, seleccionar el tamaño de la pizza, agregar ingredientes extras y elegir el tipo de entrega.
 El programa calcula automáticamente el subtotal, los descuentos, los recargos y el total que debe pagar el cliente.
 
